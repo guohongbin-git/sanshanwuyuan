@@ -1,0 +1,37 @@
+# 三山五园数字人文系统 - Git忽略配置
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+ENV/
+
+# ===== 环境变量 =====
+.env
+.env.local
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# ===== 数据文件 (大文件不提交) =====
+books/*.pdf
+books/*.tif
+books/*.png
+data/tiles/
+
+# ===== 临时文件 =====
+*.log
+*.tmp
+.cache/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
